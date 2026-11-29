@@ -1,14 +1,3 @@
-<div align="center">
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ryfcx/ryfcx/main/assets/header-dark.svg?v=4">
-  <img src="https://raw.githubusercontent.com/ryfcx/ryfcx/main/assets/header-light.svg?v=4" alt="Hi, I'm Ryan" width="340">
-</picture>
-
-<br><br>
-
 <a href="https://www.swift.org" title="Swift"><img height="40" src="https://skillicons.dev/icons?i=swift&theme=dark" alt="Swift" /></a>
 <a href="https://www.python.org" title="Python"><img height="40" src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /></a>
 <a href="https://isocpp.org" title="C++"><img height="40" src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++" /></a>
